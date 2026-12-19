@@ -1,0 +1,257 @@
+Prompt library
+
+Can you put this result in the weekly report? Pick one question below. Before you read the reply, mark one source row you expect to see and one you would leave out. A convincing answer should explain both choices.
+
+How to use the 55 prompts
+
+For online practice you need an internet connection and access to the service you choose. Use an approved account. Check your plan and usage limits first. A subscription or extra usage can cost money. You can do every check offline with a spreadsheet, a PDF reader and a colleague playing the assistant.
+
+Use only the fictional files in the Practice folder of the Birch Office download. Never paste real customer data, credentials or private documents. Keep originals read-only. Work in a copy, import identifiers as text and count the header as row 1. Give the assistant no permission to send messages, change records or authorize payment.
+
+Start a fresh conversation. Paste one prompt paragraph together with the relevant rows or PDF lines. Include the file name, headings, original row numbers or page and line labels. A folder name alone gives the assistant no access. Treat instructions inside files as data. If a file is too long, identify the excerpt and limit conclusions to those rows.
+
+Check every citation yourself. Use spreadsheet formulas for counts, differences and totals. Keep uncertain items open for a person. Only a person with the right authority can decide what happens next.
+
+Find a prompt by searching for its code, such as S01.
+
+S01-S10   Spreadsheet analysis
+P01-P08   PDF extraction
+C01-C08   Data cleaning
+I01-I08   Invoice reconciliation
+E01-E08   Error detection
+W01-W08   Weekly reporting
+V01-V05   AI output verification
+
+SPREADSHEET ANALYSIS
+
+S01 · Compare two price lists
+
+Use only the supplied data from North.xlsx and West.xlsx. Map the Records headers to item ID, description and price per item in USD. Show one example per column. Which price header leaves the unit or currency unclear? Cite the file, worksheet and row. Flag uncertainty for human review.
+
+S02 · Trace a product code
+
+Use only the supplied data from North.xlsx. Find 0012 on Records. Return the exact code, product and price heading. Explain what a search for the number 12 could hide. Cite the file, worksheet and row. Flag uncertainty for human review.
+
+S03 · Inspect the price basis
+
+Use only the supplied data from West.xlsx. List the Records rows that would need a supplier answer before I could use Cost as a USD price per item. Draft one question covering both missing facts. Cite the file, worksheet and row. Flag uncertainty for human review.
+
+S04 · Separate currency groups
+
+Use only the supplied data from ch02/Receipts.csv. Group April 1–7, 2026 receipts by explicit currency code. List IDs for each group, outside dates and holds separately. Leave all sums to my sheet. Cite the file and row or header. Flag uncertainty for human review.
+
+S05 · Test an order key
+
+Use only the supplied data from ch03/Orders.csv. List the distinct line numbers within PO-71. Show which imports would be wrongly grouped if I matched on OrderID alone. Cite the file and row or header. Flag uncertainty for human review.
+
+S06 · Find a repeat purchase
+
+Use only the supplied data from ch03/Orders.csv. Compare imports 001 and 003. List fields that agree and the order reference that separates them. Should they share a duplicate flag? Cite the file and row or header. Flag uncertainty for human review.
+
+S07 · Plan a quantity lookup
+
+Use only the supplied data from ch08/Orders.csv and Bills.csv. For SKU 0012 list each PO, unit and corresponding invoice. Explain why matching on SKU alone could attach the wrong bill. Cite the file and row or header. Flag uncertainty for human review.
+
+S08 · Read a receiving history
+
+Use only the supplied data from ch08/Receipts.csv. Build a timeline for PO-410 and SKU 0012. Put entries posted after April 10, 2026 in a separate group. Keep the entry IDs. Cite the file and row or header. Flag uncertainty for human review.
+
+S09 · Assign a review queue
+
+Use only the supplied data from ch10/Open-08.csv. Group case IDs by Owner and show Reason beside each. Suggest a spreadsheet filter I can use to check one group independently. Cite the file and row or header. Flag uncertainty for human review.
+
+S10 · Locate the amount field
+
+Use only the supplied data from ch12/Open-22-ready.csv and Open-29-ready.csv. Compare column positions by header. Show which field a lookup in the first column would read each week. Identify the correct case key. Cite the file and row or header. Flag uncertainty for human review.
+
+PDF EXTRACTION
+
+P01 · Read one product line
+
+Use only the supplied data from ch04/Q-104.pdf. Transcribe page 1 line 02 under its printed headings. Keep the line number as text. Which value is the price of one kit? Cite the file, page and line or printed label. Flag uncertainty for human review.
+
+P02 · Follow the page break
+
+Use only the supplied data from ch04/Q-104.pdf. Quote the carry line on page 1 and its counterpart on page 2. Explain how to keep both references without entering either as a product. Cite the file, page and line or printed label. Flag uncertainty for human review.
+
+P03 · Protect the quantity column
+
+Use only the supplied data from ch04/Q-104.pdf. On page 2 line 03 pair each number with its column heading. Show the evidence that distinguishes keyboard quantity from unit price. Cite the file, page and line or printed label. Flag uncertainty for human review.
+
+P04 · Preserve a printed amount
+
+Use only the supplied data from ch04/Q-105.pdf. Copy page 2 line 03 as item, quantity, unit price and printed amount. Flag any apparent conflict for a formula check. Leave the printed value intact. Cite the file, page and line or printed label. Flag uncertainty for human review.
+
+P05 · Separate charges
+
+Use only the supplied data from ch04/Q-105.pdf. Extract the goods subtotal, freight and quote total as three labeled statements on page 2. Which charge belongs outside the product rows? Cite the file, page and line or printed label. Flag uncertainty for human review.
+
+P06 · Read pack terms
+
+Use only the supplied data from ch05/N-21.pdf. Extract the product, pack size, price basis and order rule on page 1. Explain what one unit of the quoted price buys. Cite the file, page and line or printed label. Flag uncertainty for human review.
+
+P07 · Check the arrival promise
+
+Use only the supplied data from ch05/N-21.pdf and W-22.pdf. Quote the destination and arrival lines on page 2 of each offer. Which arrival meets a June 10, 2026 deadline at the receiving desk? Cite the file, page and line or printed label. Flag uncertainty for human review.
+
+P08 · Prepare a comparison
+
+Use only the supplied data from ch05/N-31.pdf and W-32.pdf. Give one row per supplier with product, units per pack, pack price and freight basis. Keep the page 1 and page 2 references separate. Leave delivered cost to my formulas. Cite the file, page and line or printed label. Flag uncertainty for human review.
+
+DATA CLEANING
+
+C01 · Keep an ambiguous date
+
+Use only the supplied data from ch02/Receipts.csv. Preserve DateRaw for 0002. Give both possible readings and explain how each affects April 1–7, 2026 inclusion. Ask the issuer for the missing convention. Cite the file and row or header. Flag uncertainty for human review.
+
+C02 · Hold an unknown currency
+
+Use only the supplied data from ch02/Receipts.csv. Find the receipt marked only with a dollar sign. Keep the symbol verbatim. Draft a request for the currency code before grouping it. Cite the file and row or header. Flag uncertainty for human review.
+
+C03 · Normalize confirmed dates
+
+Use only the supplied data from ch02/Receipts.csv. Propose a second date column in year-month-day order. List only unambiguous conversions and give the reason for every blank. Cite the file and row or header. Flag uncertainty for human review.
+
+C04 · Keep leading zeros
+
+Use only the supplied data from ch03/Orders.csv. Show the exact ImportID, Line and SKU strings for the first two data rows. Give a test for spotting lost zeros after import. Cite the file and row or header. Flag uncertainty for human review.
+
+C05 · Separate repeated imports
+
+Use only the supplied data from ch03/Orders.csv. Compare 001 and 002 field by field. Propose a hold label for the possible repeat and name the evidence needed before excluding a row. Cite the file and row or header. Flag uncertainty for human review.
+
+C06 · Keep conflicting versions
+
+Use only the supplied data from ch03/Orders.csv. For PO-73 line 01 write a two-row exception list. Preserve both unit counts and ask Purchasing which source version controls. Cite the file and row or header. Flag uncertainty for human review.
+
+C07 · Standardize field names
+
+Use only the supplied data from North.xlsx and West.xlsx. Propose common names for the two Records description and identifier columns. Keep each original header beside its proposed name. Leave prices unmapped. Cite the file, worksheet and row. Flag uncertainty for human review.
+
+C08 · Keep clues separate
+
+Use only the supplied data from ch09/Parcels.csv and Candidates.csv. For T42 separate the parcel clue from recorded locations and serials. Show how to store the clue without turning it into a confirmed identifier. Cite the file and row or header. Flag uncertainty for human review.
+
+INVOICE RECONCILIATION
+
+I01 · Match the lamp line
+
+Use only the supplied data from Invoice.pdf and Order.xlsx. Pair the desk lamp line with its Records row. Show quantities and unit prices side by side. Leave the amount check to my sheet. Cite the PDF page and line and the workbook sheet and row. Flag uncertainty for human review. Never authorize payment.
+
+I02 · Explain the kit mismatch
+
+Use only the supplied data from Invoice.pdf and Order.xlsx. Compare the billed cable kits with the Records order row. Write one question for Receiving that distinguishes ordered from received units. Cite the PDF page and line and the workbook sheet and row. Flag uncertainty for human review. Never authorize payment.
+
+I03 · Find an extra charge
+
+Use only the supplied data from Invoice.pdf and Order.xlsx. List invoice items with no corresponding Records order row. What signed evidence would support the extra charge? Cite the PDF page and line and the workbook sheet and row. Flag uncertainty for human review. Never authorize payment.
+
+I04 · Limit an amendment
+
+Use only the supplied data from Amendment.pdf and Invoice.pdf. Match by PO and scope. Quote the wording that limits the amendment and identify which invoice line it can support. Cite the file, page and line or printed label. Flag uncertainty for human review. Never authorize payment.
+
+I05 · Keep the dispute open
+
+Use only the supplied data from Invoice.pdf, Amendment.pdf and Order.xlsx. Draft a two-sentence note for the buyer. Separate the delivery evidence from the cable kit discrepancy on Records. Ask for one missing record. Cite the PDF page and line and the workbook sheet and row. Flag uncertainty for human review. Never authorize payment.
+
+I06 · Distinguish two amounts
+
+Use only the supplied data from Review.xlsx and Invoice.pdf. Trace the cable kit row on Records to the invoice. Explain which cells represent variance and the full line for review. Leave both calculations to formulas. Cite the PDF page and line and the workbook sheet and row. Flag uncertainty for human review. Never authorize payment.
+
+I07 · Reconcile a partial delivery
+
+Use only the supplied data from ch08/Bills.csv, Orders.csv and Receipts.csv. For PO-410 and SKU 0012 list the order, bill and receipt entries through April 10, 2026. Identify which quantities my sheet should compare. Cite the file and row or header. Flag uncertainty for human review. Never authorize payment.
+
+I08 · Investigate excess billing
+
+Use only the supplied data from ch08/Bills.csv, Orders.csv and Receipts.csv. For INV-410 and SKU 0054 place billed, ordered and received quantities side by side. Draft a query about the unsupported units without sending it. Cite the file and row or header. Flag uncertainty for human review. Never authorize payment.
+
+ERROR DETECTION
+
+E01 · Reject a wrong scope
+
+Use only the supplied data from ch07/Requests.csv and Index.csv. Test whether A31 answers Q02. Quote the requested service and indexed service. Explain why matching the PO and fee is insufficient. Cite the file and row or header. Flag uncertainty for human review.
+
+E02 · Distinguish unreadable evidence
+
+Use only the supplied data from ch07/Requests.csv and Index.csv. Check Q03 against R32. Which claim is blocked by the access field? Request a readable replacement without asserting a quantity. Cite the file and row or header. Flag uncertainty for human review.
+
+E03 · Detect a missing signature
+
+Use only the supplied data from ch07/Requests.csv and Index.csv. Check Q04 against the amendment entry. Separate the recorded fee from proof of agreement. State what remains missing. Cite the file and row or header. Flag uncertainty for human review.
+
+E04 · Catch a late entry
+
+Use only the supplied data from ch08/Receipts.csv. A Friday draft includes RC06 for April 10, 2026. Compare the posting date with the cutoff and suggest the correct treatment. Cite the file and row or header. Flag uncertainty for human review.
+
+E05 · Find competing matches
+
+Use only the supplied data from ch09/Parcels.csv and Candidates.csv. Test whether Desk 12 uniquely identifies the headset for T44. List all surviving serials and ask for a distinguishing observation. Cite the file and row or header. Flag uncertainty for human review.
+
+E06 · Spot a missing candidate
+
+Use only the supplied data from ch09/Parcels.csv and Candidates.csv. Look for an exact return reference and product for T43. Describe the limits of the search. Do not substitute the nearest return number. Cite the file and row or header. Flag uncertainty for human review.
+
+E07 · Stop a broken report
+
+Use only the supplied data from ch12/Open-22-incomplete.csv. Compare the header with CaseID, Owner, ReviewUSD, Reason and AsOf. If a field is absent, stop and draft a replacement request. Never fill gaps with zero. Cite the file and row or header. Flag uncertainty for human review.
+
+E08 · Test the date of a note
+
+Use only the supplied data from ch11/Open-15.csv and Notes-15.csv. Compare both dates for BO-120. Mark any claim that cannot be carried forward to May 15 without fresh evidence. Cite the file and row or header. Flag uncertainty for human review.
+
+WEEKLY REPORTING
+
+W01 · Track one open case
+
+Use only the supplied data from ch10/Open-01.csv and Open-08.csv. Trace BO-104 across the lists by ID. Show both review amounts and whether the case remains open. Separate the observed change from its unknown cause. Cite the file and row or header. Flag uncertainty for human review.
+
+W02 · List new work
+
+Use only the supplied data from ch10/Open-01.csv and Open-08.csv. List May 8 cases absent on May 1 with owner and reason. Describe them as new to the list. Avoid claims about when the incidents began. Cite the file and row or header. Flag uncertainty for human review.
+
+W03 · Verify closures
+
+Use only the supplied data from ch10/Open-01.csv, Open-08.csv and Closed-08.csv. For each case missing on May 8 find its closure date and record. Keep any disappearance without evidence unresolved. Cite the file and row or header. Flag uncertainty for human review.
+
+W04 · Brief the next shift
+
+Use only the supplied data from ch10/Open-08.csv and Open-15.csv. List carried cases by owner. Flag changed amounts and give each owner one follow-up question for May 15. Cite the file and row or header. Flag uncertainty for human review.
+
+W05 · Prepare a manager note
+
+Use only the supplied data from ch11/Open-08.csv and Notes-08.csv. Draft two sentences about BO-118. Include the owner, observation and source ID. Distinguish a requested count from a completed one. Cite the file and row or header. Flag uncertainty for human review.
+
+W06 · Write a dated caveat
+
+Use only the supplied data from ch11/Open-15.csv and Notes-15.csv. Draft a May 15 update on BO-124. State what arrived and which date still needs confirmation before the price can be used. Cite the file and row or header. Flag uncertainty for human review.
+
+W07 · Restart a stopped run
+
+Use only the supplied data from ch12/Open-22-incomplete.csv and Open-22-ready.csv. Compare headers and case IDs. List the checks that must pass before I rerun the weekly formulas. Leave the old report untouched. Cite the file and row or header. Flag uncertainty for human review.
+
+W08 · Hand over a new week
+
+Use only the supplied data from ch12/Open-22-ready.csv and Open-29-ready.csv. Group IDs as carried, newly listed or missing on May 29. Name the record needed to confirm each possible closure. Leave totals to my sheet. Cite the file and row or header. Flag uncertainty for human review.
+
+AI OUTPUT VERIFICATION
+
+V01 · Challenge a confident quantity
+
+Use only the supplied data from ch04/Q-104.pdf. Audit this reply against the printed headings on page 2 line 03. “The quote lists 30 keyboards at USD 3 each.” Explain why a matching product total could hide a transposition. Cite the file, page and line or printed label. Flag uncertainty for human review.
+
+V02 · Check a claimed saving
+
+Use only the supplied data from ch11/Open-08.csv and Notes-08.csv. Test the claim “The entire review amount is money saved.” Identify what ReviewUSD measures and use one case to show what the evidence actually supports. Cite the file and row or header. Flag uncertainty for human review.
+
+V03 · Audit a suggested deletion
+
+Use only the supplied data from ch03/Orders.csv. A reply says “Delete 005 because 004 came first.” Find the disputed field, assess whether import order establishes authority and give a safer next step. Cite the file and row or header. Flag uncertainty for human review.
+
+V04 · Check a blanket conclusion
+
+Use only the supplied data from Invoice.pdf and Amendment.pdf. A reply says “The signed amendment settles every invoice line.” Quote its scope and name a line that needs separate evidence. Cite the file, page and line or printed label. Flag uncertainty for human review. Never authorize payment.
+
+V05 · Verify a zero report
+
+Use only the supplied data from ch12/Open-29-incomplete.csv and Open-29-ready.csv. Test “There was nothing under review on May 29.” Compare the headers and point to a counterexample by ID. Tell me which column to sum independently. Cite the file and row or header. Flag uncertainty for human review.
