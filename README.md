@@ -1,26 +1,103 @@
 # AI Agents for Spreadsheets and PDFs
 
-**Prof. Dr. Ismail KIRBAS · Academy/HighTech**
+**12 No-Code Projects to Catch Errors, Reconcile Files, and Build Weekly Reports**
 
-[Download the complete practice pack (ZIP, 281 KB)](https://github.com/academyhightech/ai-agents-for-spreadsheets-and-pdfs/raw/refs/heads/main/Birch-Office-Practice.zip)
+Practice files for the book by **Prof. Dr. Ismail KIRBAS**, published by **Academy/HighTech**.
 
-[Open the 55 prompts as plain text](https://raw.githubusercontent.com/academyhightech/ai-agents-for-spreadsheets-and-pdfs/main/Prompt-library.txt)
+A purchase order totals $136. The invoice says $163. Which lines explain the difference, and what evidence would you ask for before anyone releases payment? Try Project 06 with the order, invoice and review workbook in this pack.
 
-The ZIP contains 70 files for the 12 projects and the capstone, including the same prompts in seven groups. All business records are fictional.
+[**Download the complete practice pack (ZIP, 281 KB)**](https://github.com/academyhightech/ai-agents-for-spreadsheets-and-pdfs/raw/refs/heads/main/Birch-Office-Practice.zip) · [Open the 55 prompts as plain text](https://raw.githubusercontent.com/academyhightech/ai-agents-for-spreadsheets-and-pdfs/main/Prompt-library.txt)
 
-## Getting started
+The download is free. No GitHub account or coding experience is required. The archive contains 70 files, including fictional records from Birch Office, a formula reference, worked answers and an optional local automation lab. The book contains the full lessons.
 
-1. Extract the entire ZIP and open START-HERE.txt.
-2. For Project 01, open North.xlsx and West.xlsx in Practice. Save your work in a separate workbook.
-3. For Project 06, use the order and invoice files directly inside Practice. For other projects, open the numbered folder, such as Practice/ch02.
-4. Compare your independent work with Answers.pdf. The archive also includes Formula-reference.txt and Weekly-reference.xlsx.
-5. Open Prompt-library.txt and search for S01 to try a prompt with the two price lists. Check each cited row yourself.
-6. Check quick practice on pages 13 and 14 of Answers.pdf. After Project 12, open Practice/Capstone. Save your Friday workbook before opening Monday.pdf. Compare both runs with page 15.
+## Start here
 
-The optional n8n lab has its own Lab/Practice folder. Read Lab/Setup.md and Lab/START-HERE.md first. Use only the supplied records.
+1. Download `Birch-Office-Practice.zip` using the link above. Extract the entire archive and open `START-HERE.txt`.
+2. Keep the original files unchanged. Create a separate working folder and save your calculations in a new workbook.
+3. Open `Practice/North.xlsx` and `Practice/West.xlsx`. Find the product identifier in each price list. Compare the headings and check whether leading zeros survived.
+4. Open `Prompt-library.txt` and search for **S01**. Before trying the prompt, mark a row you expect the assistant to use. Check the worksheet and row in the reply against the original.
+5. Try the new case with `Practice/West-new.xlsx`. Record your decision and the evidence behind it before opening `Answers.pdf`.
 
-## File integrity
+You need a PDF reader and a spreadsheet application that opens XLSX files and recalculates formulas. A text editor helps you inspect CSV files before importing them. After downloading, you can work offline and ask a colleague to play the assistant. An online AI service requires internet access and may charge for use. Check your account limits first.
 
-SHA-256 of Birch-Office-Practice.zip
+## Find the right files
 
+All paths in this table start inside **Practice/**. Projects 01 and 06 share the top level. For the other projects, use the numbered folder shown below. Files with the same name in different folders belong to different cases.
+
+| Project | Start with | What to check |
+| --- | --- | --- |
+| 01 · Match columns | `North.xlsx`, `West.xlsx` | Which headings describe the same field? |
+| 02 · Dates and currencies | `ch02/Receipts.csv` | Which amounts can enter this week's total? |
+| 03 · Duplicate orders | `ch03/Orders.csv` | Is this a second import or a repeat purchase? |
+| 04 · PDF extraction | `ch04/Q-104.pdf`, `ch04/Capture.csv` | Does each captured line agree with the quote? |
+| 05 · Supplier quotes | `ch05/N-21.pdf`, `ch05/W-22.pdf`, `ch05/Offers.csv` | Which offer meets the quantity and delivery requirements? |
+| 06 · Invoice review | `Order.xlsx`, `Invoice.pdf`, `Review.xlsx` | How does the price difference compare with the full value of the disputed lines? |
+| 07 · Missing evidence | `ch07/Requests.csv`, `ch07/Index.csv` | Which document would resolve each request? |
+| 08 · Quantity differences | `ch08/Orders.csv`, `ch08/Receipts.csv`, `ch08/Bills.csv` | What had arrived by the cutoff? |
+| 09 · Uncertain matches | `ch09/Parcels.csv`, `ch09/Candidates.csv` | Which matches need a person to check them? |
+| 10 · Weekly changes | `ch10/Open-01.csv`, `ch10/Open-08.csv`, `ch10/Closed-08.csv` | Which cases opened, closed or carried over? |
+| 11 · Management summary | `ch11/Open-08.csv`, `ch11/Notes-08.csv` | Can a reviewer trace each claim to a record? |
+| 12 · Repeatable reports | `ch12/Open-15.csv`, then `ch12/Open-22-incomplete.csv` and `ch12/Open-22-ready.csv` | Does the report stop when required data is missing? |
+
+### Try the invoice case first
+
+Open a copy of `Review.xlsx`. Compare each item on the order with the corresponding invoice line. Record the difference and the amount under review separately. Save your first result before reading `Amendment.pdf`. Apply only the change supported by that document and explain which lines still need evidence.
+
+For a fresh attempt, use `Order-new.pdf` and `Invoice-new.pdf` with a clean workbook. Check whether earlier evidence applies to the new order.
+
+### Capstone: the Friday invoice
+
+After Project 12, open `Practice/Capstone/`.
+
+- **Friday** — Use `Order-640.csv`, `Receiving.csv` and `Invoice-640.pdf`. Record your findings, source references and open questions. Save the Friday workbook.
+- **Monday** — Read `Monday.pdf`. Work in a copy of Friday's file. Explain what changed and what still needs human review.
+- **Check your work** — Compare both runs with page 15 of `Answers.pdf`.
+
+## Prompts and reference material
+
+| File | How to use it |
+| --- | --- |
+| [Prompt-library.txt](./Prompt-library.txt) | Choose from 55 prompts for spreadsheet analysis, PDF extraction, data cleaning, invoice reconciliation, error detection, weekly reporting and AI output verification. |
+| `Formula-reference.txt` | Check the workbook's sheet names and ranges before copying a formula. Your application may use semicolons between arguments. |
+| `Weekly-reference.xlsx` | Compare your reporting workbook with the reference after your own attempt. |
+| `Answers.pdf` | Review the worked solutions. The quick practice answers are on pages 13–14 and the capstone is on page 15. |
+
+### Check every AI response
+
+- Use only the supplied fictional records. Never upload private invoices, customer data or credentials.
+- Import identifiers and ambiguous dates as text. Check a sample row against the source before sorting or calculating.
+- Ask for a filename, worksheet and row, or a PDF page and line. Open each citation yourself.
+- Use spreadsheet formulas for totals. If a record is missing or contradictory, document what is unknown and request human review.
+- Never let an agent authorize a payment, send a message or change a source file.
+
+## Optional local n8n lab
+
+Read `Lab/Setup.md` and `Lab/START-HERE.md` before running the lab. The documented setup uses Docker Desktop, n8n and Ollama with the local `qwen3.5:9b` model. Initial downloads require internet access, storage and suitable hardware.
+
+Use the lab's own `Lab/Practice/` and `Lab/Evidence shelf/` folders. The two workflows are `Lab/Evidence104.json` and `Lab/Evidence205.json`. Keep the local editor private. Check which evidence the workflow found and where it stopped.
+
+## Troubleshooting
+
+| Symptom | What to try |
+| --- | --- |
+| There is no `ch01` or `ch06` folder | Open the files directly inside `Practice/`. |
+| A CSV opens in one column | Import it again and select the delimiter that separates the headings. |
+| An ID such as `0012` appears as `12` | Reimport the original column as text. Changing the display format alone cannot restore the original value. |
+| A formula appears as text | Check the cell format, formula separators and recalculation settings. Save the working file as XLSX. |
+| The capstone or prompts are missing | Use the practice pack link at the top of this page and extract it to a new folder. |
+
+## Verify the download
+
+The SHA-256 checksum below applies to `Birch-Office-Practice.zip`. GitHub's **Code → Download ZIP** creates a different archive of the entire repository.
+
+```text
 9a4d03fa7aec1b18f0b6c070954ec3375bd065959967fd433c7953109a0e0e06
+```
+
+On Windows, run `Get-FileHash .\Birch-Office-Practice.zip -Algorithm SHA256` in PowerShell from the download folder. On macOS, use `shasum -a 256 Birch-Office-Practice.zip`. On Linux, use `sha256sum Birch-Office-Practice.zip`.
+
+## Publisher and feedback
+
+[Academy/HighTech](https://academyhightech.com/) · [info@academyhightech.com](mailto:info@academyhightech.com)
+
+For a correction, include the project number, filename, worksheet and row or PDF page, the result you expected and what you observed. Use fictional examples and remove personal information.
