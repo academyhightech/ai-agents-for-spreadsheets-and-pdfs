@@ -60,7 +60,7 @@ After Project 12, open `Practice/Capstone/`.
 | [Prompt-library.txt](./Prompt-library.txt) | Choose from 55 prompts for spreadsheet analysis, PDF extraction, data cleaning, invoice reconciliation, error detection, weekly reporting and AI output verification. |
 | `Formula-reference.txt` | Check the workbook's sheet names and ranges before copying a formula. Your application may use semicolons between arguments. |
 | `Weekly-reference.xlsx` | Compare your reporting workbook with the reference after your own attempt. |
-| `Answers.pdf` | Review the worked solutions. The quick practice answers are on pages 13–14 and the capstone is on page 15. |
+| `Answers.pdf` | For each **Try it again** case, turn to the page with the same number as the project (Project 06 → page 6). For quick practice, use page 13 for Projects 01–06 and page 14 for Projects 07–12. The capstone is on page 15. |
 
 ### Check every AI response
 
