@@ -118,7 +118,7 @@ Use only the supplied data from ch03/Orders.csv. Show the exact ImportID, Line a
 
 C05 · Separate repeated imports
 
-Use only the supplied data from ch03/Orders.csv. Compare 001 and 002 field by field. Propose a hold label for the possible repeat and name the evidence needed before excluding a row. Cite the file and row or header. Flag uncertainty for human review.
+Use only the supplied data from ch03/Orders.csv. Compare 001 and 002 field by field. Purchasing confirms that OrderID plus Line identifies one commitment. If all purchase details agree, retain the first import. Classify 002 as a copy, conflict or separate line. Preserve both rows. Cite the file and row or header. Flag uncertainty for human review.
 
 C06 · Keep conflicting versions
 
@@ -152,7 +152,7 @@ Use only the supplied data from Amendment.pdf and Invoice.pdf. Match by PO and s
 
 I05 · Keep the dispute open
 
-Use only the supplied data from Invoice.pdf, Amendment.pdf and Order.xlsx. Draft a two-sentence note for the buyer. Separate the delivery evidence from the cable kit discrepancy on Records. Ask for one missing record. Cite the PDF page and line and the workbook sheet and row. Flag uncertainty for human review. Never authorize payment.
+Use only the supplied data from Invoice.pdf, Amendment.pdf and Order.xlsx. Draft a two-sentence note for the buyer. Separate the delivery evidence from the cable kit discrepancy on Records. Ask separately for the dated receipt and for evidence authorizing the fourth kit. Cite the PDF page and line and the workbook sheet and row. Flag uncertainty for human review. Never authorize payment.
 
 I06 · Distinguish two amounts
 

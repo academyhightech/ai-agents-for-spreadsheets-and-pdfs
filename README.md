@@ -6,7 +6,7 @@ Practice files for the book by **Prof. Dr. Ismail KIRBAS**, published by **Acade
 
 A purchase order totals $136. The invoice says $163. Which lines explain the difference, and what evidence would you ask for before anyone releases payment? Try Project 06 with the order, invoice and review workbook in this pack.
 
-[**Download the complete practice pack (ZIP, 281 KB)**](https://github.com/academyhightech/ai-agents-for-spreadsheets-and-pdfs/raw/refs/heads/main/Birch-Office-Practice.zip) · [Open the 55 prompts as plain text](https://raw.githubusercontent.com/academyhightech/ai-agents-for-spreadsheets-and-pdfs/main/Prompt-library.txt)
+[**Download the complete practice pack (ZIP, 266 KB)**](https://github.com/academyhightech/ai-agents-for-spreadsheets-and-pdfs/raw/refs/heads/main/Birch-Office-Practice.zip) · [Open the 55 prompts as plain text](https://raw.githubusercontent.com/academyhightech/ai-agents-for-spreadsheets-and-pdfs/main/Prompt-library.txt)
 
 The download is free. No GitHub account or coding experience is required. The archive contains 70 files, including fictional records from Birch Office, a formula reference, worked answers and an optional local automation lab. The book contains the full lessons.
 
@@ -91,7 +91,7 @@ Use the lab's own `Lab/Practice/` and `Lab/Evidence shelf/` folders. The two wor
 The SHA-256 checksum below applies to `Birch-Office-Practice.zip`. GitHub's **Code → Download ZIP** creates a different archive of the entire repository.
 
 ```text
-9a4d03fa7aec1b18f0b6c070954ec3375bd065959967fd433c7953109a0e0e06
+16ef6050afa18e13d997812f79ab711363ce22fdd088e811e1ed4f624b006efe
 ```
 
 On Windows, run `Get-FileHash .\Birch-Office-Practice.zip -Algorithm SHA256` in PowerShell from the download folder. On macOS, use `shasum -a 256 Birch-Office-Practice.zip`. On Linux, use `sha256sum Birch-Office-Practice.zip`.
