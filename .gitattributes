@@ -1,0 +1,5 @@
+# Keep the extracted examples byte-identical to the practice archive.
+Lab/** -text
+Formula-reference.txt -text
+*.xlsx binary
+*.pdf binary

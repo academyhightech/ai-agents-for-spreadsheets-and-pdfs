@@ -1,0 +1,19 @@
+name: birch-office-lab
+services:
+  editor:
+    image: n8nio/n8n@sha256:e58f2e66fe8f22ddc13445a3eb7bdbb9417e68fb24565fd680b1db87767ede04
+    ports:
+      - "127.0.0.1:5698:5678"
+    environment:
+      N8N_DIAGNOSTICS_ENABLED: "false"
+      N8N_VERSION_NOTIFICATIONS_ENABLED: "false"
+      N8N_RESTRICT_FILE_ACCESS_TO: /files
+      EXECUTIONS_DATA_SAVE_ON_SUCCESS: none
+      EXECUTIONS_DATA_SAVE_ON_ERROR: none
+      EXECUTIONS_DATA_SAVE_MANUAL_EXECUTIONS: "false"
+    volumes:
+      - ./Practice:/files:ro
+      - editor-data:/home/node/.n8n
+volumes:
+  editor-data:
+

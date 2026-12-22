@@ -8,6 +8,8 @@ A purchase order totals $136. The invoice says $163. Which lines explain the dif
 
 [**Download the complete practice pack (ZIP, 307 KB)**](https://github.com/academyhightech/ai-agents-for-spreadsheets-and-pdfs/raw/refs/heads/main/Birch-Office-Practice.zip) · [Open the 55 prompts as plain text](https://raw.githubusercontent.com/academyhightech/ai-agents-for-spreadsheets-and-pdfs/main/Prompt-library.txt)
 
+[Browse the n8n workflows](Lab/) · [Excel formulas](Formula-reference.txt) · [Weekly report workbook](Weekly-reference.xlsx)
+
 The download is free. No GitHub account or coding experience is required. The archive contains 74 files, including fictional records from Birch Office, a formula reference, worked answers and an optional local automation lab. The book contains the full lessons.
 
 ## Start here
@@ -77,6 +79,8 @@ After Project 12, open `Practice/Capstone/`.
 - Never let an agent authorize a payment, send a message or change a source file.
 
 ## Optional local n8n lab
+
+You can inspect [Evidence104.json](Lab/Evidence104.json), [Evidence205.json](Lab/Evidence205.json) and [compose.yaml](Lab/compose.yaml) here. To run the examples, extract the [complete practice pack](Birch-Office-Practice.zip) so the workflows can find the sample files. Start with the [setup guide](Lab/Setup.md) and follow the [walkthrough](Lab/START-HERE.md).
 
 Read `Lab/Setup.md` and `Lab/START-HERE.md` before running the lab. The documented setup uses Docker Desktop, n8n and Ollama with the local `qwen3.5:9b` model. Initial downloads require internet access, storage and suitable hardware.
 
