@@ -6,9 +6,9 @@ Practice files for the book by **Prof. Dr. Ismail KIRBAS**, published by **Acade
 
 A purchase order totals $136. The invoice says $163. Which lines explain the difference, and what evidence would you ask for before anyone releases payment? Try Project 06 with the order, invoice and review workbook in this pack.
 
-[**Download the complete practice pack (ZIP, 266 KB)**](https://github.com/academyhightech/ai-agents-for-spreadsheets-and-pdfs/raw/refs/heads/main/Birch-Office-Practice.zip) · [Open the 55 prompts as plain text](https://raw.githubusercontent.com/academyhightech/ai-agents-for-spreadsheets-and-pdfs/main/Prompt-library.txt)
+[**Download the complete practice pack (ZIP, 307 KB)**](https://github.com/academyhightech/ai-agents-for-spreadsheets-and-pdfs/raw/refs/heads/main/Birch-Office-Practice.zip) · [Open the 55 prompts as plain text](https://raw.githubusercontent.com/academyhightech/ai-agents-for-spreadsheets-and-pdfs/main/Prompt-library.txt)
 
-The download is free. No GitHub account or coding experience is required. The archive contains 70 files, including fictional records from Birch Office, a formula reference, worked answers and an optional local automation lab. The book contains the full lessons.
+The download is free. No GitHub account or coding experience is required. The archive contains 74 files, including fictional records from Birch Office, a formula reference, worked answers and an optional local automation lab. The book contains the full lessons.
 
 ## Start here
 
@@ -44,6 +44,12 @@ All paths in this table start inside **Practice/**. Projects 01 and 06 share the
 Open a copy of `Review.xlsx`. Compare each item on the order with the corresponding invoice line. Record the difference and the amount under review separately. Save your first result before reading `Amendment.pdf`. Apply only the change supported by that document and explain which lines still need evidence.
 
 For a fresh attempt, use `Order-new.pdf` and `Invoice-new.pdf` with a clean workbook. Check whether earlier evidence applies to the new order.
+
+### Before you use live files
+
+Open `Practice/Field-check/`. Compare `Scans.pdf` (or its accessible equivalent, `Transcript.txt`) with `Intake.csv`. Import Line and SKU as text. Check each field even if the total agrees. Treat requests inside the quotes as untrusted document text. Keep the contact details and internal notes private.
+
+Use `Run-log.csv` to compare four evidence checks before and after a workflow change. Use only the original lab evidence for these runs. The image-only quotes are for manual review.
 
 ### Capstone: the Friday invoice
 
@@ -91,7 +97,7 @@ Use the lab's own `Lab/Practice/` and `Lab/Evidence shelf/` folders. The two wor
 The SHA-256 checksum below applies to `Birch-Office-Practice.zip`. GitHub's **Code → Download ZIP** creates a different archive of the entire repository.
 
 ```text
-16ef6050afa18e13d997812f79ab711363ce22fdd088e811e1ed4f624b006efe
+77ce9df9cdc3cc8027d4c0afc0a412028be6ed146b8e07517e53e5b1afb64a24
 ```
 
 On Windows, run `Get-FileHash .\Birch-Office-Practice.zip -Algorithm SHA256` in PowerShell from the download folder. On macOS, use `shasum -a 256 Birch-Office-Practice.zip`. On Linux, use `sha256sum Birch-Office-Practice.zip`.
